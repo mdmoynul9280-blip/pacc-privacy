@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PACC Token Sender — Privacy Policy</title>
+<style>
+body{font-family:Segoe UI,Tahoma,sans-serif;max-width:760px;margin:24px auto;padding:0 16px 40px;color:#123;line-height:1.6}
+h1{color:#0b4f8a}h2{color:#0b4f8a;margin-top:26px}
+code{background:#eef2f6;padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<h1>PACC Token Sender — Privacy Policy</h1>
+<p>Last updated: December 2026</p>
+
+<h2>What this extension does</h2>
+<p>PACC Token Sender helps users of the <code>booking-6002.onrender.com</code> booking
+server avoid copying their login token by hand. After the user signs in themselves on the
+official site <code>svp-international.qiwa.sa</code> (with email/password, captcha and OTP),
+the extension detects the resulting login (Bearer) token on that page.</p>
+
+<h2>Data the extension handles</h2>
+<ul>
+<li><strong>Login token (Bearer token):</strong> captured only from the official sign-in
+page after the user completes sign-in, stored in the extension's local storage on the
+user's own browser, and sent only to <code>https://booking-6002.onrender.com</code>
+(the booking server the extension is built for) when the user has configured their
+Render username and secret in the extension popup.</li>
+<li><strong>Settings you enter yourself:</strong> Render username, your per-user secret,
+and main/probe slot selection. These are stored only in the extension's local storage
+on your device.</li>
+<li><strong>Booking Anun page:</strong> when you open
+<code>booking-anun-online.onrender.com</code>, the extension places your captured token
+into that page's token box and its <code>ba_token</code> browser storage so you do not
+have to paste it manually.</li>
+</ul>
+
+<h2>What the extension does not do</h2>
+<ul>
+<li>It does not collect, sell, or share data with advertisers or analytics providers.</li>
+<li>It does not send your token anywhere except the fixed booking server above and the
+Booking Anun page in your own browser.</li>
+<li>It does not enter your password for you. Sign-in, including captcha and OTP, is always
+performed by you on the official site.</li>
+</ul>
+
+<h2>Server-side storage</h2>
+<p>Tokens sent to the booking server are stored by that server (in its database or file)
+only so that server can call the PACC API on your behalf during your session-based
+booking work. Anyone with access to that token can act as your account until it expires,
+so treat the server and your credentials carefully. You can remove the local copy at any
+time by uninstalling the extension or clearing its storage, and you can ask the server
+operator to delete server-side data.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: mdmoynul9280@gmail.com</p>
+</body>
+</html>
